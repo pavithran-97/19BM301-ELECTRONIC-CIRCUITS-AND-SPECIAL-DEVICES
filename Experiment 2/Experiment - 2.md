@@ -1,123 +1,146 @@
-# Exp. No.: 2 – VOLTAGE REGULATION USING ZENER DIODE
+# Exp. No.: 1 – V-I Characteristics of Zener Diode
 
-**Date:** 
+## Aim
 
-## AIM:
+To study and plot the forward and reverse V-I characteristics of a Zener diode.
 
-To implement the Zener Diode as Voltage Regulator.
+## Apparatus Required
 
-## APPARATUS REQUIRED:
-
-| S.NO | ITEM | SPECIFICATION | QTY |
+| S.No | Apparatus | Range / Specification | Quantity |
 |---|---|---|---|
-| 1 | RPS (Regulated Power Supply) | (0-30) V | 1 |
-| 2 | Ammeter | (0-30) mA | 1 |
-| 3 | Voltmeter | (0-10) V<br>(0-1) V | 1<br>1 |
-| 4 | Connecting Wires | - | As Required |
-| 5 | Bread Board | - | 1 |
-| 6 | Resistors | 1KΩ | 1 |
-| 7 | Zener Diode | FZ 5V6 / FZ 6V2 | 1 |
+| 1 | Zener Diode | 5.8 V | 1 |
+| 2 | Resistor | 1 kΩ | 1 |
+| 3 | Voltmeter | 0–1 V, 0–30 V | Each 1 |
+| 4 | Ammeter | 0–30 mA, 0–100 mA | Each 1 |
+| 5 | Dual Regulated Power Supply | 0–30 V | 1 |
 
-## THEORY:
+## Theory
 
-Zener diodes have many of the same basic properties of ordinary semiconductor diodes. When forward biased, they conduct in the forward direction and have the same turn on voltage as ordinary diodes. For silicon this is about 0.6 volts.
+A Zener diode is a semiconductor device designed to operate in the reverse breakdown region.
 
-In the reverse direction, the operation of a Zener diode is quite different to an ordinary diode. For low voltages the diodes do not conduct as would be expected. However, once a certain voltage is reached the diode "breaks down" and current flows. Looking at the curves for a Zener diode, it can be seen that the voltage is almost constant regardless of the current carried. This means that a Zener diode provides a stable and known reference voltage. Hence they are used as Voltage regulators.
+In forward bias, it behaves like a normal PN junction diode. In reverse bias, a small current flows until the breakdown voltage is reached. Beyond this voltage, the reverse current increases rapidly while the voltage remains nearly constant.
 
-## CIRCUIT DIAGRAM:
-<img width="811" height="281" alt="image" src="https://github.com/user-attachments/assets/46464dc8-d681-43bc-a62e-227fe722c758" />
+### Types of Breakdown
+
+- **Zener Breakdown:** Occurs due to a strong electric field across the junction.
+- **Avalanche Breakdown:** Occurs due to the multiplication of charge carriers through impact ionization.
+
+Zener diodes are commonly used in voltage regulation and protection circuits.
+
+## Circuit Diagram
+
+### Forward Bias
+
+<img width="613" height="202" alt="image" src="https://github.com/user-attachments/assets/2306ccc9-736e-4b36-94b9-1f93f608a88c" />
+
+### Reverse Bias
+
+<img width="800" height="305" alt="image" src="https://github.com/user-attachments/assets/f0b24d71-099b-4a3d-b3cb-dc3d9e5a70e0" />
+
+## Formula Used
+
+**Forward Resistance:**
+
+Rꜰ = ΔVꜰ / ΔIꜰ (Ω)
+
+**Reverse Resistance:**
+
+Rʀ = ΔVʀ / ΔIʀ (Ω)
+
+Where:
+
+- Vꜰ = Forward voltage
+- Iꜰ = Forward current
+- Vʀ = Reverse voltage
+- Iʀ = Reverse current
+
+## Procedure
+
+### Forward Bias
+
+1. Make the connections as per the circuit diagram.
+2. Switch on the regulated power supply.
+3. Increase the forward voltage gradually.
+4. Note the corresponding forward current.
+5. Tabulate the observed readings.
+6. Plot the graph between Vꜰ and Iꜰ.
+7. Calculate the forward resistance and locate the Q-point.
+
+### Reverse Bias
+
+1. Make the connections as per the reverse bias circuit diagram.
+2. Switch on the regulated power supply.
+3. Gradually increase the reverse voltage.
+4. Record the corresponding reverse current.
+5. Observe the rapid increase in current near the breakdown voltage.
+6. Tabulate the observed readings.
+7. Plot the graph between Vʀ and Iʀ.
+8. Determine the Zener breakdown voltage and reverse resistance.
+
+## Observation Table
+
+| S.NO | Forward Voltage (V) | Forward Current (mA) | Reverse Voltage (V) | Reverse Current (mA) |
+|---|---|---|---|---|
+| 1 | 0.1 | 0 | 1.0 | 0.5 |
+| 2 | 0.2 | 0.4 | 2.3 | 1.0 |
+| 3 | 0.3 | 1.0 | 3.5 | 5.0 |
+| 4 | 0.4 | 2.0 | 3.8 | 8.5 |
+| 5 | 0.5 | 3.0 | 4.0 | 15.5 |
+| 6 | 0.6 | 5.4 | 4.1 | 20.5 |
+| 7 | 0.7 | 15.8 | 4.2 | 28.0 |
+
+## Model Graph
+<img width="720" height="350" alt="image" src="https://github.com/user-attachments/assets/e9188c12-6b97-47ac-a1e2-673f43514bb3" />
+
+## Graph (plotted from observed readings)
+
+<img width="1200" height="825" alt="exp1_zener_vi" src="https://github.com/user-attachments/assets/1a0e0126-f157-4f53-8023-23a067174ce3" />
 
 
-## PROCEDURE:
+## Calculations
 
-1. The connections are made as per the circuit diagram.
-2. Keep Load resistance R<sub>L</sub> constant.
-3. Vary the Input voltage and note down the corresponding output voltage.
-4. Now keep voltage constant vary the R<sub>L</sub> and note down the voltmeter corresponding reading.
-5. Plot the respective regulations graph.
+**Forward resistance** (taken on the steep part of the forward curve, between 0.6 V and 0.7 V):
 
-## TABULATION:
+$$R_F = \frac{\Delta V_F}{\Delta I_F} = \frac{0.7 - 0.6}{(15.8 - 5.4)\times10^{-3}} = \frac{0.1}{10.4\times10^{-3}} \approx 9.6\ \Omega$$
 
-### LINE REGULATION:
+**Reverse (dynamic Zener) resistance** (in the breakdown region, between 4.1 V and 4.2 V):
 
-Load Resistance R<sub>L</sub> ≈ 0.8 KΩ (series resistor R<sub>S</sub> = 1 KΩ)
+$$R_R = \frac{\Delta V_R}{\Delta I_R} = \frac{4.2 - 4.1}{(28.0 - 20.5)\times10^{-3}} = \frac{0.1}{7.5\times10^{-3}} \approx 13.3\ \Omega$$
 
-| S.NO | Input Voltage V<sub>in</sub> (V) | Output Voltage V<sub>out</sub> (V) |
-|---|---|---|
-| 1 | 4.5 | 2.0 |
-| 2 | 7.0 | 3.0 |
-| 3 | 7.5 | 3.2 |
-| 4 | 9.0 | 3.9 |
-| 5 | 11.3 | 4.6 |
-| 6 | 13.2 | 5.2 |
-| 7 | 15.0 | 5.2 |
-| 8 | 17.4 | 5.2 |
+**Forward cut-in voltage:** the forward current starts rising steeply at about 0.6 V, so the cut-in voltage is about 0.6 V.
 
-### LOAD REGULATION:
+**Zener breakdown voltage:** the reverse current rises sharply after about 3.8–4.0 V and the voltage stays near 4.0–4.2 V. Extending the straight breakdown line down to \(I_R = 0\) gives ≈ 3.8 V. So **V<sub>Z</sub> ≈ 4.0 V**.
 
-Input Voltage V<sub>in</sub> ≈ 11 V (series resistor R<sub>S</sub> = 1 KΩ)
+| Parameter | Value |
+|---|---|
+| Forward Resistance (Rꜰ) | ≈ 9.6 Ω |
+| Reverse (Zener) Resistance (Rʀ) | ≈ 13.3 Ω |
+| Forward Cut-in Voltage | ≈ 0.6 V |
+| Zener Breakdown Voltage | ≈ 4.0 V |
 
-| S.NO | Load Resistance R<sub>L</sub> (Ω) | Output Voltage V<sub>out</sub> (V) |
-|---|---|---|
-| 1 | 0 | 0 |
-| 2 | 100 | 1.0 |
-| 3 | 200 | 1.8 |
-| 4 | 400 | 3.0 |
-| 5 | 600 | 3.2 |
-| 6 | 800 | 5.0 |
-| 7 | 1900 | 5.1 |
-| 8 | 2300 | 5.2 |
-| 9 | 2350 | 5.2 |
-| 10 | 2400 | 5.2 |
-| 11 | 2450 | 5.2 |
+> **Note:** The apparatus list says the Zener diode is 5.8 V, but the readings show breakdown at about 4 V. Check which diode was actually used. The calculated values above come from the recorded readings.
 
-## MODEL GRAPH:
-<img width="577" height="216" alt="image" src="https://github.com/user-attachments/assets/2a12cf17-36ca-4947-8f74-f55f4b308038" />
+## Precautions
 
-### LOAD REGULATION:
+- Verify the circuit connections before switching on the power supply.
+- Increase the supply voltage gradually.
+- Maintain the correct polarity of the diode.
+- Use a series resistor to limit the current.
+- Do not exceed the rated current of the Zener diode.
+- Convert current from mA to A while calculating resistance.
 
-- X-axis: R<sub>L</sub> (Ω)
-- Y-axis: V<sub>out</sub> (V)
+## Applications
 
+- Voltage regulation
+- Overvoltage protection
+- Voltage reference circuits
+- Clipping circuits
 
-### LINE REGULATION:
+## Result
 
-- X-axis: V<sub>in</sub> (V)
-- Y-axis: V<sub>out</sub> (V)
+Thus, the forward and reverse V-I characteristics of the Zener diode were studied and plotted.
 
-## GRAPH (plotted from observed readings):
-
-<img width="800" alt="Line and load regulation" src="images/exp2_regulation.png" />
-
-## CALCULATION:
-
-**Regulated output (Zener) voltage:** V<sub>Z</sub> = 5.2 V (output stays constant at 5.2 V in both tests)
-
-**Line regulation** (regulated region, V<sub>in</sub> = 13.2 V → 17.4 V, R<sub>L</sub> constant):
-
-$$\text{Line regulation} = \frac{\Delta V_{out}}{\Delta V_{in}}\times100 = \frac{5.2-5.2}{17.4-13.2}\times100 = 0\ \%$$
-
-**Load regulation** (regulated region; V<sub>NL</sub> at R<sub>L</sub> = 2450 Ω, V<sub>FL</sub> at R<sub>L</sub> = 1900 Ω):
-
-$$\text{Load regulation} = \frac{V_{NL}-V_{FL}}{V_{FL}}\times100 = \frac{5.2-5.1}{5.1}\times100 \approx 1.96\ \%$$
-
-**Minimum load resistance for regulation** (V<sub>in</sub> = 11 V, R<sub>S</sub> = 1 kΩ):
-
-$$R_{L(min)} = \frac{R_S V_Z}{V_{in}-V_Z} = \frac{1000\times5.2}{11-5.2} \approx 897\ \Omega$$
-
-This agrees with the table: the output drops below 5.2 V when R<sub>L</sub> is less than about 0.9 kΩ.
-
-**Zener current at the highest input** (V<sub>in</sub> = 17.4 V, R<sub>L</sub> ≈ 0.8 kΩ):
-
-$$I_S = \frac{V_{in}-V_Z}{R_S} = \frac{17.4-5.2}{1000} = 12.2\ \text{mA},\quad I_L = \frac{5.2}{800} = 6.5\ \text{mA},\quad I_Z = I_S - I_L = 5.7\ \text{mA}$$
-
-> **Notes on recorded data:** The R<sub>L</sub> and V<sub>in</sub> values were blank in the original record. They were worked out from the unregulated part of the readings, where \(V_{out} = V_{in}R_L/(R_L+R_S)\): R<sub>L</sub> ≈ 0.69–0.8 kΩ and V<sub>in</sub> ≈ 11 V. Replace them with your actual settings if they differ. The load resistance column only makes sense in **Ω**, not KΩ, so the unit was corrected.
-
-## RESULT:
-
-Thus the working of Zener diode as Voltage Regulator is implemented and verified.
-
-- Regulated output voltage V<sub>Z</sub> = 5.2 V
-- Line regulation (V<sub>in</sub> 13.2 V → 17.4 V) = 0 %
-- Load regulation (R<sub>L</sub> 1.9 kΩ → 2.45 kΩ) ≈ 1.96 %
-- Minimum load resistance for regulation ≈ 0.9 kΩ (at V<sub>in</sub> = 11 V)
+- Forward resistance R<sub>F</sub> ≈ 9.6 Ω
+- Reverse (Zener) resistance R<sub>R</sub> ≈ 13.3 Ω
+- Forward cut-in voltage ≈ 0.6 V
+- Zener breakdown voltage V<sub>Z</sub> ≈ 4.0 V
